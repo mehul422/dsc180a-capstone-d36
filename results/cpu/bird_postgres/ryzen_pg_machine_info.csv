@@ -1,0 +1,20 @@
+Field,Value
+Machine,"amd-halo (AMD Ryzen, local host, no pod)"
+CPU,AMD RYZEN AI MAX+ 395 w/ Radeon 8060S
+Logical CPUs visible,32
+CPU limit,none
+Memory,125.1 GB
+GPU,integrated Radeon 8060S (not used by this test)
+OS,"Linux 6.18.35+rex+2-amd64 x86_64, glibc 2.41"
+Python,3.13.5
+psycopg2,2.9.13
+PostgreSQL,"16.16 (conda-forge build, gcc 15.3.0), private server on port 5433"
+shared_buffers,128MB (default)
+work_mem,4MB (default)
+effective_cache_size,4GB
+max_connections,100
+max_parallel_workers_per_gather,2
+jit,on
+Database,"BIRD (75 tables, 1022 MB)"
+Timeout (s),5
+Max CPU temp (C),85.6 at 32 workers (limit 103)

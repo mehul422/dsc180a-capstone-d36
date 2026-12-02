@@ -1,0 +1,14 @@
+Field,Value
+Machine,"Caseys-MacBook-Air-2 (MacBook Air, local)"
+CPU,Apple M4
+Logical CPUs visible,10
+Memory,16 GB
+GPU,Not used
+OS,macOS 26.2 (arm64)
+Python,3.14.2
+Database,"PostgreSQL 18.1 (Postgres.app), local server"
+Database loaded,"BIRD Mini-Dev (BIRD_dev.sql), 75 tables, 1022 MB"
+Load notes,99 harmless errors during load: ALTER TABLE OWNER TO a user that does not exist on this Mac
+Connection,"localhost:5432, psycopg2, one connection per worker"
+Postgres memory settings,See the 'postgres_*' lines in each _summary.txt (not copied here)
+Max CPU temperature,Not available on macOS

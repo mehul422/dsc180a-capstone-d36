@@ -1,0 +1,10 @@
+Metric,Our result,Best public result,Notes
+Throughput (Offline),"~7,160 images/sec",(fill from mlcommons.org),"A100-SXM4-80GB, PyTorch FP16, batch 256, random input images; estimated as 198000 images / 27.7 s"
+Latency (SingleStream),"5.29 ms mean, 5.31 ms p90",(fill from mlcommons.org),"188.8 QPS, batch 1, result VALID"
+Precision,FP16 (PyTorch),INT8 (TensorRT),Official submissions use INT8 with TensorRT
+
+Metric,Our result,Best public result,Notes
+Framework,PyTorch + timm (resnet50.tv_in1k weights),TensorRT optimized engine,MLPerf loadgen (mlcommons-loadgen) used for both scenarios
+GPU,NVIDIA A100-SXM4-80GB,(fill from mlcommons.org),"Host: AMD EPYC 7742, node-1-1.sdsc.optiputer.net, 4-CPU pod limit"
+Max GPU temp,58 C,,Limit 103 C
+Accuracy,not measured,,No ImageNet access; speed-only run with random images

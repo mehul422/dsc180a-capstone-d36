@@ -1,0 +1,41 @@
+=== METADATA ===
+test: BIRD Mini-Dev gold SQL (PostgreSQL), no LLM
+start_time_utc: 2026-11-16T21:21:58+00:00
+node: cs-bird-a100-EPYC7742
+hostname: cs-bird-a100
+cpu: AMD EPYC 7742 64-Core Processor
+cpus_visible: 128
+memory_total_gb: 503.7
+os: Linux-6.8.0-149-generic-x86_64-with-glibc2.35
+python: 3.10.12
+psycopg2: 2.9.2 (dt dec pq3 ext lo64)
+postgres_version: PostgreSQL 14.24 (Ubuntu 14.24-0ubuntu0.22.04.1) on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, 64-bit
+postgres_shared_buffers: 128MB
+postgres_work_mem: 4MB
+postgres_effective_cache_size: 4GB
+postgres_max_connections: 100
+postgres_max_parallel_workers_per_gather: 2
+postgres_jit: on
+database_size: 1019 MB
+gpu: NVIDIA A100-SXM4-80GB, 81920 MiB, 615.71.09
+workers: 16
+repeats: 3
+timeout_s: 5.0
+command: bird_pg.py --root /root/MINIDEV --host /var/run/postgresql --port 5432 --workers 16 --repeats 3 --timeout 5 --node cs-bird-a100-EPYC7742
+=== RESULT ===
+queries_run: 1500
+failed: 0 (timeouts: 0, oom: 0, server_crash: 0, other_errors: 0)
+wall_time_s: 9.04
+queries_per_s: 165.89
+latency_median_s: 0.0131
+latency_p95_s: 0.3996
+latency_max_s: 1.8831
+peak_client_process_rss_gb: 0.03
+peak_postgres_server_mem_gb: 0.42 (RssAnon + largest RssShmem (approximate))
+peak_container_mem_gb: 3.04
+peak_system_mem_used_gb: 235.03
+max_cpu_temp_c: 56.8
+max_gpu_temp_c: 36.0
+temp_limit_c: 103.0
+temperature_check: OK
+=== END ===

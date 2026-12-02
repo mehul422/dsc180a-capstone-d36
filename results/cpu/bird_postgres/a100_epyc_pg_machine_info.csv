@@ -1,0 +1,21 @@
+Field,Value
+Machine,AMD EPYC 7742 (NRP/Nautilus A100 pod cs-bird-a100)
+Node,node-1-1.sdsc.optiputer.net
+CPU,AMD EPYC 7742 64-Core Processor
+Logical CPUs visible (host),128
+CPU limit (pod),4
+Memory (host),503.7 GB
+Memory limit (pod),16 GiB
+GPU,"NVIDIA A100-SXM4-80GB, 80 GB, driver 615.71.09 (idle, not used by this test)"
+OS,"Linux 6.8.0-149-generic x86_64, glibc 2.35 (Ubuntu 22.04 image)"
+Python,3.10.12
+psycopg2,2.9.2
+PostgreSQL,14.24
+shared_buffers,128MB (default)
+work_mem,4MB (default)
+effective_cache_size,4GB
+max_connections,100
+jit,on
+Database,"BIRD (75 tables, 1019 MB)"
+Timeout (s),5
+Max CPU temp (C),57.8 (limit 103)

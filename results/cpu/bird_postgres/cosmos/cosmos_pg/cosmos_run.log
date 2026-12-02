@@ -1,0 +1,13 @@
+x8000c1s0b0n0
+CPU(s):                                  192
+Model name:                              AMD Instinct MI300A Accelerator
+Thread(s) per core:                      2
+Core(s) per socket:                      24
+CPU(s) scaling MHz:                      100%
+               total        used        free      shared  buff/cache   available
+Mem:             501          54         448          49          50         447
+tmpfs           251G   50G  202G  20% /
+waiting for server to start.... done
+server started
+load errors: 0
+75

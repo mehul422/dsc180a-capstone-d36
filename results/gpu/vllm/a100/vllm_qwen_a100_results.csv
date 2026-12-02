@@ -1,0 +1,8 @@
+Metric,Run 1 (cold start),"Run 2 (warm, recommended)"
+Successful requests,100,100
+Output throughput (tok/s),843.35,996.95
+Mean TTFT (ms),119.16,27.27
+P99 TTFT (ms),2279.47,32.27
+P99 end-to-end latency (ms),2775.61,532.83
+Duration (s),15.18,12.84
+Peak concurrent requests (client-reported),12,12

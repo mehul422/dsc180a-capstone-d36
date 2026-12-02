@@ -1,0 +1,31 @@
+=== METADATA ===
+test: BIRD Mini-Dev gold SQL (SQLite), no LLM
+start_time_utc: 2026-11-10T04:30:48+00:00
+node: sl-um-es2.slateci.io
+hostname: cs-bird
+cpu: Intel(R) Xeon(R) Gold 5115 CPU @ 2.40GHz
+cpus_visible: 40
+memory_total_gb: 125.5
+os: Linux-5.15.0-202-generic-x86_64-with-glibc2.35
+python: 3.10.12
+sqlite_library: 3.37.2
+gpu: none
+workers: 4
+repeats: 1
+timeout_s: 60.0
+command: bird_gold.py --root /root/minidev/MINIDEV --workers 4 --node sl-um-es2.slateci.io
+=== RESULT ===
+queries_run: 500
+failed: 0 (timeouts: 0, oom: 0)
+wall_time_s: 14.03
+queries_per_s: 35.65
+latency_median_s: 0.0070
+latency_p95_s: 0.4432
+latency_max_s: 4.0091
+peak_process_rss_gb: 0.03
+peak_system_mem_used_gb: 49.82
+max_cpu_temp_c: 45.0
+max_gpu_temp_c: None
+temp_limit_c: 103.0
+temperature_check: OK
+=== END ===

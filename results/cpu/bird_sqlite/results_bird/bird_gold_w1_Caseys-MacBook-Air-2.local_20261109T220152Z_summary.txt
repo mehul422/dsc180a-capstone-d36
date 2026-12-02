@@ -1,0 +1,31 @@
+=== METADATA ===
+test: BIRD Mini-Dev gold SQL (SQLite), no LLM
+start_time_utc: 2026-11-09T22:01:52+00:00
+node: Caseys-MacBook-Air-2.local
+hostname: Caseys-MacBook-Air-2.local
+cpu: Apple M4
+cpus_visible: 10
+memory_total_gb: 16.0
+os: macOS-26.2-arm64-arm-64bit-Mach-O
+python: 3.14.2
+sqlite_library: 3.50.4
+gpu: none
+workers: 1
+repeats: 1
+timeout_s: 60.0
+command: bird_gold.py --root /Users/caseyso/Desktop/benchmark/minidev/MINIDEV --workers 1
+=== RESULT ===
+queries_run: 500
+failed: 1 (timeouts: 1, oom: 0)
+wall_time_s: 99.19
+queries_per_s: 5.04
+latency_median_s: 0.0010
+latency_p95_s: 0.0769
+latency_max_s: 60.0006
+peak_process_rss_gb: 0.03
+peak_system_mem_used_gb: 0.00
+max_cpu_temp_c: None
+max_gpu_temp_c: None
+temp_limit_c: 103.0
+temperature_check: temperature not available
+=== END ===

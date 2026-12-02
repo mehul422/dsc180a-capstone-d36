@@ -1,0 +1,21 @@
+Field,Value
+Machine,SDSC Cosmos compute node (AMD Instinct MI300A)
+Slurm job,"109701 (batch, --exclusive, whole node)"
+CPU,AMD Instinct MI300A Accelerator (4 APUs per node)
+Logical CPUs visible,192 (24 cores per socket x 4 sockets x 2 threads)
+CPU limit,none (whole node)
+Memory,501.9 GB
+GPU,4x AMD Instinct MI300A (not used by this test)
+OS,"Linux 6.4.0-150700.53.31-default x86_64, glibc 2.38"
+Python,3.11.18
+psycopg2,2.9.9
+PostgreSQL,"16.16 (conda-forge build, gcc 15.3.0), private server, data on node-local /tmp"
+shared_buffers,128MB (default)
+work_mem,4MB (default)
+effective_cache_size,4GB
+max_connections,"100 (default, too low for the 64-worker run)"
+max_parallel_workers_per_gather,2
+jit,on
+Database,"BIRD (75 tables, 1026 MB)"
+Timeout (s),5
+Max temp reading (C),51.0 (limit 103)

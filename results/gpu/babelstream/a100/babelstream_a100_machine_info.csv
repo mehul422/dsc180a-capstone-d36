@@ -1,0 +1,17 @@
+Field,Value
+Machine,NVIDIA A100-SXM4-80GB (NRP/Nautilus A100 pod cs-bird-a100)
+Node,node-1-1.sdsc.optiputer.net
+GPU,"NVIDIA A100-SXM4-80GB, 80 GB HBM2e, compute capability 8.0"
+GPU driver,615.71.09 (CUDA driver API 13040)
+Host CPU,AMD EPYC 7742 64-Core Processor
+Logical CPUs visible (host),128
+CPU limit (pod),4
+Memory (host),503.7 GB
+Memory limit (pod),16 GiB
+OS,"Linux 6.8.0-149-generic x86_64, glibc 2.35 (Ubuntu 22.04 image)"
+Benchmark,"BabelStream 5.0, CUDA model, built for sm_80"
+Precision,double (FP64)
+Array size,"268435456 elements (2147.5 MB per array, 6442.5 MB total)"
+Iterations,100
+GPU temp / power / SM clock (after run),35 C / 116.07 W / 1410 MHz
+Log file,/root/babelstream_a100.log (on pod)

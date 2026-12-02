@@ -1,0 +1,31 @@
+=== METADATA ===
+test: BIRD Mini-Dev gold SQL (SQLite), no LLM
+start_time_utc: 2026-11-10T04:59:30+00:00
+node: amd-halo
+hostname: amd-halo.ucsd.edu
+cpu: AMD RYZEN AI MAX+ 395 w/ Radeon 8060S
+cpus_visible: 32
+memory_total_gb: 125.1
+os: Linux-6.18.35+rex+2-amd64-x86_64-with-glibc2.41
+python: 3.13.5
+sqlite_library: 3.46.1
+gpu: none
+workers: 4
+repeats: 1
+timeout_s: 5.0
+command: bird_gold.py --root /home/cjso/minidev/MINIDEV --workers 4 --timeout 5 --node amd-halo
+=== RESULT ===
+queries_run: 500
+failed: 2 (timeouts: 2, oom: 0)
+wall_time_s: 6.61
+queries_per_s: 75.66
+latency_median_s: 0.0010
+latency_p95_s: 0.0704
+latency_max_s: 5.0009
+peak_process_rss_gb: 0.04
+peak_system_mem_used_gb: 30.94
+max_cpu_temp_c: 76.0
+max_gpu_temp_c: None
+temp_limit_c: 103.0
+temperature_check: OK
+=== END ===

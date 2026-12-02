@@ -1,0 +1,21 @@
+Field,Value
+Machine,Intel Xeon Gold 6230 (NRP/Nautilus CPU pod cs-bird-pg)
+Node,k8s-haosu-19.sdsc.optiputer.net
+CPU,Intel Xeon Gold 6230 @ 2.10GHz
+Logical CPUs visible (host),80
+CPU limit (pod),4
+Memory (host),376.5 GB
+Memory limit (pod),16 GiB
+GPU,none
+OS,"Linux 6.8.0-149-generic x86_64, glibc 2.35 (Ubuntu 22.04 image)"
+Python,3.10.12
+psycopg2,2.9.13
+PostgreSQL,14.24
+shared_buffers,128MB (default)
+work_mem,4MB (default)
+effective_cache_size,4GB
+max_connections,100
+jit,on
+Database,"BIRD (75 tables, 1019 MB)"
+Timeout (s),5
+Max CPU temp (C),68 (limit 103)

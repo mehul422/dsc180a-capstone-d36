@@ -1,0 +1,11 @@
+Field,Value
+Model,Qwen/Qwen2.5-1.5B-Instruct
+Precision,FP16 (--dtype float16)
+Engine,vLLM 0.31.0 (torch 2.13.0+cu130)
+GPU,NVIDIA A100-SXM4-80GB
+Host CPU,AMD EPYC 7713 64-Core Processor
+Pod,cs-bird-a100 (nvidia/cuda:12.4.1-devel-ubuntu22.04)
+Server flags,"--dtype float16 --max-model-len 2048 --port 8000; VLLM_USE_FLASHINFER_SAMPLER=0 (FlashInfer sampler disabled, container CUDA 12.4 compiler too old)"
+Benchmark command,vllm bench serve --backend vllm --dataset-name random --random-input-len 128 --random-output-len 128 --num-prompts 100 --max-concurrency 4 --ignore-eos --seed 0
+Requests,"100 per run, 128 input / 128 output tokens, concurrency 4"
+Date,2026-11-18

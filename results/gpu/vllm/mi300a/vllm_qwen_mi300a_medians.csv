@@ -1,0 +1,7 @@
+Concurrency,Input tokens,Runs,Output tokens/s,Mean TTFT (ms),P99 TTFT (ms),P99 E2E latency (ms),Duration (s),Notes
+1,128,3,358.3,15.5,16.4,365.7,35.7,
+4,128,3,1009.4,23.4,30.8,512.2,12.7,
+16,128,3,16.8,66732.4,105829.5,161906.6,761.3,"Anomalous: TTFT 50-106 s, ~15-40 tok/s; not representative of steady-state"
+32,128,1,24.2,106013.2,113572.0,174096.6,677.9,"Anomalous: TTFT 50-106 s, ~15-40 tok/s; not representative of steady-state"
+64,128,1,41.5,95933.6,111217.2,224190.8,789.9,"Anomalous: TTFT 50-106 s, ~15-40 tok/s; not representative of steady-state"
+1-64,1024,0,,,,,,Not run: ~55 s per request on MI300A in this container (est. 90+ min for C1 alone)

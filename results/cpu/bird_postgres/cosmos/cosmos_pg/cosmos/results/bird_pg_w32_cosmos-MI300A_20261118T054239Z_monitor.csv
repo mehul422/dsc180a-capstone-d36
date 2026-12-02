@@ -1,0 +1,4 @@
+t_utc,cpu_temp_c,cpu_mhz,load1,mem_used_gb,postgres_mem_gb,container_mem_gb,gpu_temp_c,gpu_power_w,gpu_sm_mhz,gpu_util_pct
+2026-11-18T05:42:40+00:00,50.0,3700,4.8,57.06,0.093,,,,,
+2026-11-18T05:42:41+00:00,50.0,3700,4.8,57.27,0.227,,,,,
+2026-11-18T05:42:42+00:00,50.0,3700,4.8,57.37,0.291,,,,,

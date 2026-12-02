@@ -1,0 +1,8 @@
+Metric,Our result,Best public result,Notes
+Throughput,"4,621 images/sec (median of 5 runs)",(fill from mlcommons.org: A100 + TensorRT INT8),"Batch 32, random input images. About 4.9x the L4 result (941 img/sec) with the same PyTorch FP16 software stack"
+Latency/batch,6.93 ms/batch,(fill from mlcommons.org: A100 + TensorRT),Batch 32. About 4.9x faster per batch than the L4 (34.00 ms)
+Precision,FP16 (PyTorch),INT8 (TensorRT),Official submissions use INT8 with TensorRT
+
+Metric,Our result,Best public result,Notes
+Framework,PyTorch 2.14.1 + CUDA 13.0 (timm resnet50.tv_in1k),TensorRT optimized engine,"Runs varied by under 0.5 percent (4,605 to 4,623 img/sec)"
+GPU,NVIDIA A100-SXM4-80GB,NVIDIA A100 (same GPU),"Host: AMD EPYC 7742, node-1-1.sdsc.optiputer.net. GPU temp 36 C before, 54 C after (limit 103 C)"

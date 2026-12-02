@@ -1,0 +1,6 @@
+Factor,Our setup,Best setup,Impact
+Framework,PyTorch 2.14.1 (eager),NVIDIA TensorRT,Typically 2-4x speedup from TensorRT
+Precision,FP16,INT8 quantization (the A100 has no FP8),Typically about 2x speedup from INT8
+Batch size,32,Larger batches (128-256),"Larger batches improve throughput. Measured on this A100: about 7,160 img/sec at batch 256 (MLPerf Offline run, with channels_last) vs 4,621 img/sec at batch 32"
+Optimization,None,"CUDA graphs, kernel fusion, channels_last",Further 1.5-2x speedup (estimate)
+Model format,Standard PyTorch,TensorRT compiled engine,Removes Python overhead

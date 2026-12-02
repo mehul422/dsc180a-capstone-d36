@@ -1,0 +1,9 @@
+Model,"Qwen2.5-1.5B-Instruct, FP16"
+Hardware,"1 of 4 MI300A APUs (HIP_VISIBLE_DEVICES=0), SDSC Cosmos"
+Container,"rocm/vllm rocm7.14.1 py3.14 torch 2.11.0, vLLM 0.23.1.dev1, HIP 7.14.60850"
+Server flags,"--dtype float16 --max-model-len 2048; cudagraph_capture_sizes [1,2,4,8,16,32,64]"
+Client,"vllm bench serve, random dataset, input 128, output 128, --ignore-eos, seed 0"
+Requests,"max(100, 4C)"
+Repetitions,"3 for C1, C4, C16; 1 for C32, C64 (time limits)"
+Warm-up,Full pass over all shapes before measuring
+Not run,"Input 1,024 tokens (about 55 s/request)"

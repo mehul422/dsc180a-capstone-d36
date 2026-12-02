@@ -1,0 +1,2 @@
+t_utc,cpu_temp_c,cpu_mhz,load1,mem_used_gb,gpu_temp_c,gpu_power_w,gpu_sm_mhz,gpu_util_pct
+2026-11-09T22:01:17+00:00,,,2.17,,,,,

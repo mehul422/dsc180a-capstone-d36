@@ -1,0 +1,14 @@
+Field,Value
+Machine,AMD Instinct MI300A (SDSC Cosmos)
+Node,"x8000c1s1b1n0 (job 110525; 1 of 4 APUs, HIP_VISIBLE_DEVICES=0)"
+GPU,"AMD Instinct MI300A, gfx942"
+GPU driver,70051831 (HIP driver)
+Host CPU,AMD MI300A APU (192 logical CPUs on node)
+Memory (host),501.9 GB
+Benchmark,"BabelStream 5.0, HIP model, built for gfx942 (--offload-arch=gfx942)"
+Precision,double (FP64)
+Array size,"268435456 elements (2147.5 MB per array, 6442.5 MB total)"
+Iterations,100
+Vendor peak (AMD datasheet),5.3 TB/s
+Triad median vs peak,"63.5% (3,366,552.8 MB/s)"
+Log file,~/babel_110525.out (on Cosmos)
