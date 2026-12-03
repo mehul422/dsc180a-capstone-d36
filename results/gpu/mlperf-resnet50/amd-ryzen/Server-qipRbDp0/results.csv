@@ -1,0 +1,13 @@
+run_id,timestamp,hostname,benchmark_version,run_status,scenario,mode,target_qps,metric_name,value,unit
+Server-qipRbDp0,2026-11-18T05:50:20Z,amd-halo.ucsd.edu,5.0.22 @ 5c282545dc,invalid,Server,PerformanceOnly,1000,Completed samples per second,199.99,samples/s
+Server-qipRbDp0,2026-11-18T05:50:20Z,amd-halo.ucsd.edu,5.0.22 @ 5c282545dc,invalid,Server,PerformanceOnly,1000,Scheduled samples per second,999.39,samples/s
+Server-qipRbDp0,2026-11-18T05:50:20Z,amd-halo.ucsd.edu,5.0.22 @ 5c282545dc,invalid,Server,PerformanceOnly,1000,Min latency (ns),7737920,ns
+Server-qipRbDp0,2026-11-18T05:50:20Z,amd-halo.ucsd.edu,5.0.22 @ 5c282545dc,invalid,Server,PerformanceOnly,1000,Max latency (ns),2398392347580,ns
+Server-qipRbDp0,2026-11-18T05:50:20Z,amd-halo.ucsd.edu,5.0.22 @ 5c282545dc,invalid,Server,PerformanceOnly,1000,Mean latency (ns),1196919810994,ns
+Server-qipRbDp0,2026-11-18T05:50:20Z,amd-halo.ucsd.edu,5.0.22 @ 5c282545dc,invalid,Server,PerformanceOnly,1000,50.00 percentile latency (ns),1196861452770,ns
+Server-qipRbDp0,2026-11-18T05:50:20Z,amd-halo.ucsd.edu,5.0.22 @ 5c282545dc,invalid,Server,PerformanceOnly,1000,90.00 percentile latency (ns),2157920869538,ns
+Server-qipRbDp0,2026-11-18T05:50:20Z,amd-halo.ucsd.edu,5.0.22 @ 5c282545dc,invalid,Server,PerformanceOnly,1000,95.00 percentile latency (ns),2278305056450,ns
+Server-qipRbDp0,2026-11-18T05:50:20Z,amd-halo.ucsd.edu,5.0.22 @ 5c282545dc,invalid,Server,PerformanceOnly,1000,97.00 percentile latency (ns),2326156602732,ns
+Server-qipRbDp0,2026-11-18T05:50:20Z,amd-halo.ucsd.edu,5.0.22 @ 5c282545dc,invalid,Server,PerformanceOnly,1000,99.00 percentile latency (ns),2374369941655,ns
+Server-qipRbDp0,2026-11-18T05:50:20Z,amd-halo.ucsd.edu,5.0.22 @ 5c282545dc,invalid,Server,PerformanceOnly,1000,99.90 percentile latency (ns),2395962746322,ns
+Server-qipRbDp0,2026-11-18T05:50:20Z,amd-halo.ucsd.edu,5.0.22 @ 5c282545dc,invalid,Server,PerformanceOnly,1000,target_latency (ns),15000000,ns
