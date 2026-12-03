@@ -1,0 +1,3 @@
+run_id,timestamp,hostname,benchmark_version,run_status,model,input_tokens,concurrency,repetition,completed,failed,output_throughput,mean_ttft_ms,mean_tpot_ms,p99_e2el_ms,output_throughput_unit
+qwen-sweep-20261106T225656Z-48d9ffd2,2026-11-06T22:56:56+00:00,amd-halo.ucsd.edu,0.21.0,success,Qwen2.5-7B-Instruct,128,1,1,100,0,15.994749684890126,125.26659555267541,62.024697500233366,8020.6164424540475,tokens/s
+qwen-sweep-20261106T225656Z-48d9ffd2,2026-11-06T22:56:56+00:00,amd-halo.ucsd.edu,0.21.0,success,Qwen2.5-7B-Instruct,128,1,2,100,0,16.088741947081925,77.13274226058275,62.03557047501617,7976.9974992237985,tokens/s

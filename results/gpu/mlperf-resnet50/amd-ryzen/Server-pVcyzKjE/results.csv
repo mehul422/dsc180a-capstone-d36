@@ -1,0 +1,13 @@
+run_id,timestamp,hostname,benchmark_version,run_status,scenario,mode,target_qps,metric_name,value,unit
+Server-pVcyzKjE,2026-11-18T18:14:00Z,amd-halo.ucsd.edu,5.0.22 @ 5c282545dc,valid,Server,PerformanceOnly,100,Completed samples per second,100.53,samples/s
+Server-pVcyzKjE,2026-11-18T18:14:00Z,amd-halo.ucsd.edu,5.0.22 @ 5c282545dc,valid,Server,PerformanceOnly,100,Scheduled samples per second,100.53,samples/s
+Server-pVcyzKjE,2026-11-18T18:14:00Z,amd-halo.ucsd.edu,5.0.22 @ 5c282545dc,valid,Server,PerformanceOnly,100,Min latency (ns),3291761,ns
+Server-pVcyzKjE,2026-11-18T18:14:00Z,amd-halo.ucsd.edu,5.0.22 @ 5c282545dc,valid,Server,PerformanceOnly,100,Max latency (ns),95427489,ns
+Server-pVcyzKjE,2026-11-18T18:14:00Z,amd-halo.ucsd.edu,5.0.22 @ 5c282545dc,valid,Server,PerformanceOnly,100,Mean latency (ns),5320792,ns
+Server-pVcyzKjE,2026-11-18T18:14:00Z,amd-halo.ucsd.edu,5.0.22 @ 5c282545dc,valid,Server,PerformanceOnly,100,50.00 percentile latency (ns),4707999,ns
+Server-pVcyzKjE,2026-11-18T18:14:00Z,amd-halo.ucsd.edu,5.0.22 @ 5c282545dc,valid,Server,PerformanceOnly,100,90.00 percentile latency (ns),7579396,ns
+Server-pVcyzKjE,2026-11-18T18:14:00Z,amd-halo.ucsd.edu,5.0.22 @ 5c282545dc,valid,Server,PerformanceOnly,100,95.00 percentile latency (ns),8755527,ns
+Server-pVcyzKjE,2026-11-18T18:14:00Z,amd-halo.ucsd.edu,5.0.22 @ 5c282545dc,valid,Server,PerformanceOnly,100,97.00 percentile latency (ns),9736887,ns
+Server-pVcyzKjE,2026-11-18T18:14:00Z,amd-halo.ucsd.edu,5.0.22 @ 5c282545dc,valid,Server,PerformanceOnly,100,99.00 percentile latency (ns),11552549,ns
+Server-pVcyzKjE,2026-11-18T18:14:00Z,amd-halo.ucsd.edu,5.0.22 @ 5c282545dc,valid,Server,PerformanceOnly,100,99.90 percentile latency (ns),15857111,ns
+Server-pVcyzKjE,2026-11-18T18:14:00Z,amd-halo.ucsd.edu,5.0.22 @ 5c282545dc,valid,Server,PerformanceOnly,100,target_latency (ns),15000000,ns

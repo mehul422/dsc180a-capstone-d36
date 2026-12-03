@@ -1,0 +1,11 @@
+{
+  "output_length": 128,
+  "num_prompts": "max(100, 4 * concurrency)",
+  "warmups": 5,
+  "dtype": "float16",
+  "max_model_len": 2048,
+  "gpu_memory_utilization": 0.2,
+  "temperature": 0,
+  "seed": 42,
+  "eager": true
+}

@@ -1,0 +1,4 @@
+run_id,timestamp,hostname,benchmark_version,run_status,workload
+20261118T212437Z-QpxiJNBc,2026-11-18T21:24:37+00:00,amd-halo.ucsd.edu,75f297d44c5e68d24a2f7643fe1eb11e49313238,failed,offline-accuracy
+20261118T212437Z-QpxiJNBc,2026-11-18T21:24:37+00:00,amd-halo.ucsd.edu,75f297d44c5e68d24a2f7643fe1eb11e49313238,failed,offline-performance
+20261118T212437Z-QpxiJNBc,2026-11-18T21:24:37+00:00,amd-halo.ucsd.edu,75f297d44c5e68d24a2f7643fe1eb11e49313238,failed,server-performance

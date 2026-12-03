@@ -1,0 +1,2 @@
+run_id,timestamp,hostname,benchmark_version,run_status,operation,bandwidth,bandwidth_unit,schema_version,benchmark_name,configuration
+20261104T220108.998157Z-99e50b3019bf,2026-11-04T22:01:08.998856+00:00,amd-halo.ucsd.edu,5cb9445483786f3502b12b8faab8414f8c5873b1,failed,,,MB/s,1.0,BabelStream,"{""array_size"": 33554432, ""iterations"": 100, ""repetitions"": 5, ""device"": 0, ""timeout_seconds"": 1800, ""precision"": ""double"", ""backend"": ""HIP""}"
