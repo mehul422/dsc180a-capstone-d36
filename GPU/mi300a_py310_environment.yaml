@@ -1,0 +1,17 @@
+name: mi300a_py310
+channels:
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/rocm6.1
+      - torch==2.5.1+rocm6.1
+      - torchvision==0.20.1+rocm6.1
+      - torchaudio==2.5.1+rocm6.1
+      - vllm-rocm==0.6.3
+      - openai
+      - qdrant-client
+      - beir
+      - sentence-transformers
+      - pandas

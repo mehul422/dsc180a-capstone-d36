@@ -1,0 +1,20 @@
+Hardware Node,Phase,Software/Engine,Model Tested,Concurrency/Threads,Throughput (Tokens/s | MB/s | Events/s),Mean TTFT (ms),P99 TTFT (ms),P99 Latency (ms),VRAM/RAM Used (GB),Notes
+AMD EPYC 7662,1 - Crawl,STREAM Copy,,32GB RAM allocated; 8 threads used,1067.3,,,,,MB/s
+AMD EPYC 7662,1 - Crawl,STREAM Triad,,32GB RAM allocated; 8 threads used,1603.3,,,,,MB/s
+AMD EPYC 7662,1 - Crawl,Sysbench Prime (CPU Math),,20000 max prime; 8 threads used,436.94,,,,,events/s
+AMD MI300A,1 - Crawl,vLLM Throughput (Tokens/s),LLaMA-3 8B,"100 prompts (512 in / 128 out), BF16",10374.8,1340.95,3529.01,1257.01,,Tokens/s
+AMD EPYC 7662,1 - Crawl,DuckDB TPC-H,,Scale Factor=1; 8 threads used,1,,,,,sec
+AMD EPYC 7662,1 - Crawl,Postgres TPC-C,,5000 transcations; 8 threads used,5175.367322,,,,,tps
+Nvidia A100,1 - Crawl,vLLM Throughput (Tokens/s),,,,,,,,
+AMD MI300A,2 - Walk,vLLM Concurrency Sweep,LLaMA-3 8B,"100 prompts, 1 req/s",103.79,264.33,3024.20,22.47,,Tokens/s
+AMD MI300A,2 - Walk,vLLM Concurrency Sweep,LLaMA-3 8B,"100 prompts, 4 req/s",405.85,140.07,2017.79,30.01,,Tokens/s
+AMD MI300A,2 - Walk,vLLM Concurrency Sweep,LLaMA-3 8B,"100 prompts, 8 req/s",768.05,41.31,61.62,23.05,,Tokens/s
+AMD MI300A,2 - Walk,vLLM Concurrency Sweep,LLaMA-3 8B,"100 prompts, 16 req/s",1309.30,49.86,138.10,50.05,,Tokens/s
+AMD MI300A,2 - Walk,vLLM Concurrency Sweep,LLaMA-3 8B,"100 prompts, 32 req/s",1853.47,62.04,233.22,96.12,,Tokens/s
+AMD MI300A,2 - Walk,Spider 2.0 / DB Agent,LLaMA-3 8B,Interactive DB Agent,,~32-755,,~275-515,,66.7% Success Rate
+AMD MI300A,2 - Walk,AgentBench OS Environment,LLaMA-3 8B,OS Environment,,707.60,,860.20,,Passed (Output: 3)
+AMD MI300A,2 - Walk,AgentX / ThunderAgent Prefix Trace,LLaMA-3 8B,Turn 1 (~1782 tokens),,1131.58,,,,Cold start (no cache)
+AMD MI300A,2 - Walk,AgentX / ThunderAgent Prefix Trace,LLaMA-3 8B,Turns 2-5 (~1800-1875 tokens w/ Prefix Caching),,53.00,,,,Prefix caching enabled (~53 ms TTFT)
+AMD MI300A,2 - Walk,RAG Pipeline (Qdrant + vLLM),LLaMA-3 8B,"Qdrant in-memory, BEIR Retrieval+Generation",,837.67,,1403.43,,Mean CPU Vector Retrieval (Qdrant): 17.41 ms
+AMD MI300A,2 - Walk,RAG Pipeline (Qdrant + vLLM),LLaMA-3 70B,"Qdrant in-memory, BEIR Retrieval+Generation",,1347.76,,1736.87,,Mean CPU Vector Retrieval (Qdrant): 21.01 ms
+AMD MI300A,2 - Walk,Onyx EnterpriseRAG,LLaMA-3 70B,"Massive Context (~7.7k tokens), TP=4",,3631.75,,4155.05,,Dramatic Prefix Caching effect: Q1: 7641ms -> Q3: 292ms

@@ -1,0 +1,91 @@
+project:
+  name: "DSC 180A Capstone (D36) - AI Hardware Benchmarking"
+  owner: "Mehul Verma (meverma)"
+  repository: "https://github.com/mehul422/dsc180a-capstone-d36"
+
+cluster:
+  name: "SDSC Cosmos"
+  scheduler: "Slurm"
+  hardware: "AMD Instinct MI300A APU (4x 128GB Unified HBM3 per node, SPX mode)"
+  allocation_flags:
+    nodes: 1
+    exclusive: true
+    time: "02:00:00"
+  environment:
+    rocm_module: "rocm"
+    conda_env: "mi300a_py310"
+    workspace: "/cosmos/vast/scratch/$USER/walk_phase"
+
+benchmarks:
+  phase1_crawl:
+    cpu_baselines:
+      hardware: "AMD EPYC 7662"
+      threads: 8
+      memory_gb: 32
+      suites:
+        - name: "STREAM Copy & Triad"
+        - name: "Sysbench Prime (CPU Math)"
+          max_prime: 20000
+        - name: "DuckDB TPC-H"
+          scale_factor: 1
+        - name: "Postgres TPC-C"
+          transactions: 5000
+    gpu_baseline:
+      engine: "vLLM"
+      model: "NousResearch/Meta-Llama-3-8B"
+      dtype: "bfloat16"
+      tensor_parallel_size: 1
+      hip_visible_devices: "0"
+      num_prompts: 100
+      input_len: 512
+      output_len: 128
+      online_serving_request_rate: 8
+
+  phase2_walk:
+    vllm_concurrency_sweep:
+      engine: "vLLM"
+      model: "NousResearch/Meta-Llama-3-8B"
+      dtype: "bfloat16"
+      tensor_parallel_size: 1
+      enable_prefix_caching: true
+      num_prompts: 100
+      input_len: 512
+      output_len: 128
+      request_rates: [1, 4, 8, 16, 32]
+
+    agentic_workflows:
+      engine: "vLLM"
+      model: "NousResearch/Meta-Llama-3-8B"
+      enable_prefix_caching: true
+      suites:
+        - name: "Spider 2.0-Lite / DB Agent"
+          evaluation_metric: "Execution Accuracy (SQLite set equivalence)"
+        - name: "AgentBench OS Environment"
+        - name: "AgentX / ThunderAgent Prefix Trace"
+          turns: 5
+          approx_context_tokens: 1800
+
+    rag_beir_scifact:
+      vector_db: "Qdrant (Python in-memory CPU mode)"
+      embedder: "all-MiniLM-L6-v2"
+      embedder_device: "cpu"
+      dataset: "BEIR SciFact"
+      indexed_docs: 500
+      top_k: 3
+      num_queries: 20
+      max_tokens: 64
+      models_tested:
+        - model: "NousResearch/Meta-Llama-3-8B"
+          tensor_parallel_size: 1
+        - model: "NousResearch/Meta-Llama-3-70B-Instruct"
+          tensor_parallel_size: 4
+
+    onyx_enterprise_rag:
+      engine: "vLLM"
+      model: "NousResearch/Meta-Llama-3-70B-Instruct"
+      dtype: "bfloat16"
+      tensor_parallel_size: 4
+      enable_prefix_caching: true
+      approx_context_tokens: 7700
+      max_tokens: 128
+      num_queries: 3
